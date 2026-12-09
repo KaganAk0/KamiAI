@@ -2,8 +2,6 @@
 <!-- ===================== -->
 <!--      KAMI AI          -->
 <!-- ===================== -->
-<!-- TYPE-C DESTEKLİ ⚡ Goblinhan Yıkan -->
-<!-- TYPE-C SUPPORTED ⚡ Goblinhan Yıkan -->
 
 <a id="readme-top"></a>
 
@@ -19,10 +17,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/KaganAk71/KamiAI?style=for-the-badge&color=ff0080">
-  <img src="https://img.shields.io/github/forks/KaganAk71/KamiAI?style=for-the-badge&color=00eaff">
-  <img src="https://img.shields.io/github/issues/KaganAk71/KamiAI?style=for-the-badge&color=ffe600">
-  <img src="https://img.shields.io/github/license/KaganAk71/KamiAI?style=for-the-badge&color=7CFF00">
+  <img src="https://img.shields.io/github/stars/KaganAk0/KamiAI?style=for-the-badge&color=ff0080">
+  <img src="https://img.shields.io/github/forks/KaganAk0/KamiAI?style=for-the-badge&color=00eaff">
+  <img src="https://img.shields.io/github/issues/KaganAk0/KamiAI?style=for-the-badge&color=ffe600">
+  <img src="https://img.shields.io/github/license/KaganAk0/KamiAI?style=for-the-badge&color=7CFF00">
 </p>
 
 <!--<p align="center">
@@ -83,7 +81,7 @@ Bulut tabanlı sistemlerin aksine:
 ### ⚙️ Kurulum
 
 ```bash
-git clone https://github.com/KaganAk71/KamiAI.git
+git clone https://github.com/KaganAk0/KamiAI.git
 cd KamiAI
 npm install
 npm run dev
@@ -144,7 +142,7 @@ Unlike cloud-based solutions:
 ### ⚙️ Installation
 
 ```bash
-git clone https://github.com/KaganAk71/KamiAI.git
+git clone https://github.com/KaganAk0/KamiAI.git
 cd KamiAI
 npm install
 npm run dev
@@ -181,7 +179,7 @@ Contributions, issues, and feature requests are welcome!
 ## 🧑‍💻 Developer
 
 **KağanAk**
-🔗 [https://github.com/KaganAk71](https://github.com/KaganAk71)
+🔗 [https://github.com/KaganAk0](https://github.com/KaganAk0)
 
 ---
 

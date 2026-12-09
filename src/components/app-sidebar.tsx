@@ -91,7 +91,7 @@ export function AppSidebar({ activeTab, onTabChange }: SidebarProps) {
 
             <div className="mt-4 text-center space-y-2">
                 <p className="text-[10px] text-muted-foreground/60 font-medium">
-                    Built with <span className="text-primary font-bold">Vibe Coding</span> by <a href="https://github.com/KaganAk71/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors underline decoration-dotted">KağanAk</a>
+                    Built with <span className="text-primary font-bold">Vibe Coding</span> by <a href="https://github.com/KaganAk0/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors underline decoration-dotted">KağanAk</a>
                 </p>
                 <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/5 border border-white/5 text-[9px] font-bold text-muted-foreground/50 uppercase tracking-tighter">
                     <span className="w-1.5 h-1.5 rounded-full bg-red-500/50" />
